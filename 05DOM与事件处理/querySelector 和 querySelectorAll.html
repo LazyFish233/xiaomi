@@ -1,0 +1,29 @@
+<!--使用 querySelector 和 querySelectorAll：
+document.querySelector(selector) 返回文档中匹配指定 CSS 选择器的第一个元素，
+document.querySelectorAll(selector) 返回所有匹配的元素（NodeList）。
+选择器可以是标签名、类名、ID 等，功能非常强大。-->
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM操作示例</title>
+</head>
+
+<body>
+    <ul>
+        <li class="listItem">列表项1</li>
+        <li class="listItem">列表项2</li>
+    </ul>
+    <script>
+        let firstListItem = document.querySelector('.listItem');
+        console.log(firstListItem.textContent);
+
+        let allListItems = document.querySelectorAll('.listItem');
+        for (let i = 0; i < allListItems.length; i++) {
+            allListItems[i].style.backgroundColor = 'lightgray';
+        }
+    </script>
+</body>
+
+</html>

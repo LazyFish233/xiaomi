@@ -1,0 +1,22 @@
+<!--鼠标事件：如 click（点击）、mouseover（鼠标悬停）、
+mouseout（鼠标移出）、mousedown（鼠标按下）、mouseup（鼠标抬起）等-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>鼠标事件</title>
+</head>
+<body>
+    <div id="myDiv">悬停我</div>
+    <script>
+        let div = document.getElementById('myDiv');
+        div.addEventListener('mouseover', function () {
+            this.style.backgroundColor = 'yellow';
+        });
+        div.addEventListener('mouseout', function () {
+            this.style.backgroundColor = 'white';
+        });
+    </script>
+
+</body>
+</html>

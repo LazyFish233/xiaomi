@@ -1,0 +1,18 @@
+<!--键盘事件：如 keydown（键盘按键按下）、
+keyup（键盘按键抬起）、keypress（键盘按键按下并产生字符）等-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>键盘事件</title>
+</head>
+<body>
+    <input type="text" id="myInput">
+    <script>
+        let input = document.getElementById('myInput');
+        input.addEventListener('keydown', function (event) {
+            console.log(`按下的键: ${event.key}`);
+        });
+    </script>
+</body>
+</html>

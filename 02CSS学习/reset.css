@@ -1,0 +1,11 @@
+body,p,ul,ol,dl,dt{
+    margin:0px;
+    padding:0px;
+}
+ul,ol{
+    list-style:none;
+}
+input{
+    border:none;
+    outline:none;
+}

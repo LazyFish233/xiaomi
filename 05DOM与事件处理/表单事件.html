@@ -1,0 +1,24 @@
+<!--表单事件：如 submit（表单提交）、input（输入框内容改变）、
+change（表单元素值改变）等-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>表单事件</title>
+</head>
+<body>
+    <form id="myForm">
+        <input type="text" id="nameInput">
+        <input type="submit" value="提交">
+    </form>
+    <script>
+        let form = document.getElementById('myForm');
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            let name = document.getElementById('nameInput').value;
+            alert(`你输入的名字是: ${name}`);
+        });
+    </script>
+
+</body>
+</html>

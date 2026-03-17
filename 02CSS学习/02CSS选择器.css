@@ -1,0 +1,44 @@
+/*
+后代选择器
+*/
+div a{
+    color: orange;
+}
+
+/*
+子代选择器
+*/
+div>a{
+    color: red;
+}
+
+/*
+组合选择器
+*/
+tr,li{
+    color: cornflowerblue;
+}
+
+/*
+伪类选择器
+*/
+
+/*没有被访问过a的状态*/
+a:link{
+    color:orange;
+}
+
+/*访问过后a的状态*/
+a:visited{
+    color:green;
+}
+
+/*鼠标悬浮时a的状态*/
+a:hover{
+    color:black;
+}
+
+/*鼠标摁住时a的状态*/
+a:active{
+    color:purple;
+}

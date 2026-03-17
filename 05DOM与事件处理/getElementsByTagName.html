@@ -1,0 +1,23 @@
+<!--通过标签名获取：document.getElementsByTagName(tagName)
+可以获取文档中所有指定标签名的元素，
+返回的是一个 HTMLCollection（类似数组的对象）。-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM操作示例</title>
+</head>
+<body>
+    <p>段落1</p>
+    <p>段落2</p>
+    <script>
+      let paragraphs = document.getElementsByTagName('p');
+      for(let i = 0;i < paragraphs.length;i++){
+        console.log(paragraphs[i].textContent)
+        console.log(typeof (paragraphs[i]))
+
+      }
+    </script>
+
+</body>
+</html>

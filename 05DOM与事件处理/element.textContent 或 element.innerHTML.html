@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM操作示例</title>
+</head>
+
+<body>
+    <span id="mySpan">原始文本</span>
+    <script>
+        let span = document.getElementById('mySpan');
+        span.textContent = '新的文本';
+
+        let anotherSpan = document.createElement('span');
+        anotherSpan.innerHTML = '<strong>加粗文本</strong>';
+        document.body.appendChild(anotherSpan);
+    </script>
+</body>
+
+</html>

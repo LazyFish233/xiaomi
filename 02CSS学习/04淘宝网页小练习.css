@@ -1,0 +1,21 @@
+body{
+    color:black;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration:none;
+    border: red solid;
+}
+h1{
+    color: red;
+}
+
+p{
+    font-weight: normal;
+    color: gray;
+    text-decoration: gray underline;
+}
+
+a:hover{
+        color: red;
+        text-decoration: red underline;
+    }

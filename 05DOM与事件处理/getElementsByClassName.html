@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM操作示例</title>
+</head>
+<body>
+    <div class = 'myClass'>Div1</div>
+    <div class = 'myClass'>Div2</div>
+    <script>
+      let divs = document.getElementsByClassName('myClass');
+      for (let i = 0;i < divs.length;i++){
+        divs[i].style.color = 'pink';
+      }
+    </script>
+</body>
+</html>

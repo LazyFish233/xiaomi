@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>事件处理示例</title>
+</head>
+<body>
+    <button onclick = "alert('按钮被点击了')">点击我</button>
+    <button id = "myButton">我是按钮</button>
+    <button id = "myButton1">我是按钮ohhhhh</button>
+    <script>
+      let button = document.getElementById("myButton")
+      button.onclick = function (){
+        alert("按钮被点击了");
+      }
+      let button1 = document.getElementById("myButton1")
+      button1.addEventListener('click',function (){
+          alert("第一次点击");
+      })
+      button1.addEventListener('click',function (){
+          alert("第二次点击");
+      })
+    </script>
+</body>
+</html>
